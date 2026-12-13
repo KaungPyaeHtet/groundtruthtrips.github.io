@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% comment %}
+  Page of a student project (projects/<trip>/<project>/index.md).
+  See projects/README.md.
+{% endcomment %}
+{% assign trip = site.editions | where: "slug", page.trip | first %}
+{% capture image_src %}{% include project-image-src.html project=page %}{% endcapture %}
+<article class="page project container">
+  {% if trip %}<a class="back-link" href="{{ trip.url | relative_url }}#projects-heading">&larr; {{ trip.title }} projects</a>{% endif %}
+  <h1 class="page__title">{{ page.title }}</h1>
+  {% if page.team and page.team.size > 0 %}<p class="project__team">By {{ page.team | array_to_sentence_string }}</p>{% endif %}
+  {% if page.description %}<p class="project__lead">{{ page.description }}</p>{% endif %}
+  {% if image_src != "" %}<img class="project__image" src="{{ image_src }}" alt="">{% endif %}
+  {% if page.external_url and page.external_url != "" %}
+    <p><a class="button button--primary" href="{{ page.external_url | escape }}" target="_blank" rel="noopener noreferrer">Visit the project &#8599;</a></p>
+  {% endif %}
+  <div class="page__content">
+    {{ content }}
+  </div>
+</article>

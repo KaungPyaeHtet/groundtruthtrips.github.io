@@ -101,8 +101,19 @@ than listed as a partner).
 
 Optional fields you can add to any edition as they become relevant:
 `students_count`, `application_link`, `contact`, `gallery`, `reports`,
-`github_repos`, `projects`. See the commented-out examples in
+`github_repos`. See the commented-out examples in
 `_editions/bintan-2026.md` for the expected shape of each.
+
+## Student projects
+
+Students add their projects without touching the trip's file: each project is
+a folder `projects/<trip>/<project>/` whose `index.md` (or `index.html`) front
+matter (title, description, image, trip, optional `external_url`) becomes a
+card in the trip page's Projects section. The card links to the project's own
+page on this site or to an external website. The step-by-step guide for
+students is [`projects/README.md`](projects/README.md); the examples are
+`projects/bintan-2026/example-project/` (a page on this site) and
+`projects/bintan-2026/bioblitz/` (an external website).
 
 ## Deployment (GitHub Pages)
 
@@ -131,9 +142,11 @@ just update those two values and rebuild — no template changes needed.
 
 ```
 _config.yml          Site configuration, collection setup
-_layouts/             default.html, page.html, home.html, edition.html
-_includes/             header.html, footer.html, edition-card.html, head.html
+_layouts/             default.html, page.html, home.html, edition.html, project.html
+_includes/             header.html, footer.html, edition-card.html, head.html,
+                       project-card.html, project-image-src.html
 _editions/            One Markdown file per trip (the collection)
+projects/             Student projects, one folder per project (see projects/README.md)
 assets/css/main.scss  Design tokens (CSS custom properties) + all styles
 assets/images/        One folder per edition for its photos
 index.md               Homepage

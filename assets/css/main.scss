@@ -1123,13 +1123,69 @@ button { font-family: inherit; }
   margin-top: var(--space-2);
 }
 
-.projects-grid--empty { display: none; }
-
-.project-card {
-  padding: var(--space-3);
+.project-card__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+
+  &:hover { border-color: var(--color-primary); }
+}
+
+.project-card__media {
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  background-position: center;
+}
+
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+}
+
+.project-card__title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.project-card__description {
+  margin: 0.4rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.project-card__more {
+  margin: auto 0 0;
+  padding-top: var(--space-2);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-primary-dark);
+}
+
+// Student project page (_layouts/project.html)
+.project__team {
+  margin-top: -0.5rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.project__lead {
+  font-size: 1.15rem;
+}
+
+.project__image {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-md);
+  margin-block: var(--space-3);
 }
 
 // Map embed

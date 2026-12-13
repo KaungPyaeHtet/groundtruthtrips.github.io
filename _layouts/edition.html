@@ -289,20 +289,16 @@ layout: default
 
     <section class="edition-section" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
-      {% if page.projects and page.projects.size > 0 %}
+      {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
+      {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
+      {% if trip_projects.size > 0 %}
         <div class="projects-grid">
-          {% for project in page.projects %}
-            <div class="project-card">
-              <h3>{{ project.title }}</h3>
-              {% if project.description %}<p>{{ project.description }}</p>{% endif %}
-              {% if project.url %}<a href="{{ project.url }}">View project</a>{% endif %}
-            </div>
+          {% for project in trip_projects %}
+            {% include project-card.html project=project %}
           {% endfor %}
         </div>
       {% else %}
         <p>Projects will be developed during the trip in response to challenges identified together with local partners.</p>
-        <!-- Future project cards for this edition can be added via a `projects:` list in the front matter. -->
-        <div class="projects-grid projects-grid--empty" aria-hidden="true"></div>
       {% endif %}
     </section>
 

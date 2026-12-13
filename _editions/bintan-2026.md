@@ -274,10 +274,8 @@ gallery:
 # github_repos:
 #   - name: "ground-truth-bintan-2026"
 #     url: ""
-# projects:
-#   - title: "Project name"
-#     description: "One-line description."
-#     url: ""
+# Student projects are not listed here: each lives in its own folder under
+# projects/bintan-2026/ (see projects/README.md).
 ---
 
 Ground Truth: Bintan 2026 combines field activities, conservation learning, cross-cultural exchange, and student-led computing projects.

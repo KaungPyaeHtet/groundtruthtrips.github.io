@@ -1,0 +1,14 @@
+{% assign p = include.project %}
+{% capture image_src %}{% include project-image-src.html project=p %}{% endcapture %}
+{% assign is_external = false %}
+{% if p.external_url and p.external_url != "" %}{% assign is_external = true %}{% endif %}
+<article class="project-card">
+  <a class="project-card__link" href="{% if is_external %}{{ p.external_url | escape }}{% else %}{{ p.url | relative_url }}{% endif %}"{% if is_external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+    <div class="project-card__media{% if image_src == "" %} edition-card__media--placeholder{% endif %}"{% if image_src != "" %} style="background-image:url('{{ image_src }}');"{% endif %} aria-hidden="true"></div>
+    <div class="project-card__body">
+      <h3 class="project-card__title">{{ p.title }}</h3>
+      {% if p.description %}<p class="project-card__description">{{ p.description }}</p>{% endif %}
+      <p class="project-card__more">{% if is_external %}Visit the project &#8599;{% else %}View project &rarr;{% endif %}</p>
+    </div>
+  </a>
+</article>

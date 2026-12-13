@@ -1,0 +1,13 @@
+{%- comment -%}
+  Prints the URL of a student project's image. `image` may be a file in the
+  project's own folder (cover.jpg), a site path (/assets/...) or a full URL.
+  Use with capture: {% capture src %}{% include project-image-src.html project=p %}{% endcapture %}
+{%- endcomment -%}
+{%- assign img = include.project.image -%}
+{%- if img and img != "" -%}
+  {%- assign first = img | slice: 0 -%}
+  {%- if img contains "://" -%}{{ img }}
+  {%- elsif first == "/" -%}{{ img | relative_url }}
+  {%- else -%}{{ include.project.dir | append: img | relative_url }}
+  {%- endif -%}
+{%- endif -%}

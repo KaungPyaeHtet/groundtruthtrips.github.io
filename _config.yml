@@ -31,6 +31,11 @@ defaults:
       path: ""
     values:
       layout: "page"
+  # Student projects: projects/<trip>/<project>/index.md (see projects/README.md)
+  - scope:
+      path: "projects"
+    values:
+      layout: "project"
 
 # ----------------------------------------------------------------------
 # Build settings
@@ -56,5 +61,6 @@ exclude:
   - vendor
   - node_modules
   - ".sass-cache"
+  - projects/README.md
   # Internal planning documents must never be published to the built site.
   - "*.docx"
