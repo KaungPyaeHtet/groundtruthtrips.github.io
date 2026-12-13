@@ -159,6 +159,21 @@ layout: default
     </section>
     {% endif %}
 
+    <section class="edition-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
+      {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
+      {% if trip_projects.size > 0 %}
+        <div class="projects-grid">
+          {% for project in trip_projects %}
+            {% include project-card.html project=project %}
+          {% endfor %}
+        </div>
+      {% else %}
+        <p>Projects will be developed during the trip in response to challenges identified together with local partners.</p>
+      {% endif %}
+    </section>
+
     {% if page.bioblitz and page.bioblitz.url %}
     <section class="edition-section" aria-labelledby="bioblitz-heading">
       <h2 id="bioblitz-heading">Bioblitz</h2>
@@ -286,21 +301,6 @@ layout: default
       </ul>
     </section>
     {% endif %}
-
-    <section class="edition-section" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
-      {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
-      {% if trip_projects.size > 0 %}
-        <div class="projects-grid">
-          {% for project in trip_projects %}
-            {% include project-card.html project=project %}
-          {% endfor %}
-        </div>
-      {% else %}
-        <p>Projects will be developed during the trip in response to challenges identified together with local partners.</p>
-      {% endif %}
-    </section>
 
     <section class="edition-section" aria-labelledby="location-heading">
       <h2 id="location-heading">Location</h2>
