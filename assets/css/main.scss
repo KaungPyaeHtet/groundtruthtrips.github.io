@@ -613,6 +613,13 @@ button { font-family: inherit; }
   }
 }
 
+.edition-theme-song {
+  margin: var(--space-3) 0 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
 .edition-hero__credit {
   position: relative;
   z-index: 2;

@@ -46,6 +46,10 @@ layout: default
 
   <div class="container edition__body">
 
+    {% if page.theme_song_url %}
+    <p class="edition-theme-song"><span aria-hidden="true">&#9835;</span> This page is best viewed while listening to <a href="{{ page.theme_song_url | escape }}" target="_blank" rel="noopener noreferrer">the group&rsquo;s official theme song</a>.</p>
+    {% endif %}
+
     {% unless content == empty %}
     <section class="edition-section" aria-labelledby="about-heading">
       <h2 id="about-heading">About</h2>
