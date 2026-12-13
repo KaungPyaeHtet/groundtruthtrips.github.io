@@ -69,3 +69,66 @@ document.querySelectorAll("[data-inat-project]").forEach(function (box) {
       status.textContent = "The latest observations could not be loaded. See them on iNaturalist instead.";
     });
 });
+
+// Fills in the Bioblitz highlights: each card names an observation id, and the
+// photo and scientific name are loaded from iNaturalist. Without
+// JavaScript, or if the API is unreachable, the cards still show the title,
+// caption and a link to the observation.
+(function () {
+  var cards = document.querySelectorAll("[data-inat-observation]");
+  if (cards.length === 0) return;
+  var ids = Array.prototype.map.call(cards, function (card) {
+    return card.getAttribute("data-inat-observation");
+  });
+
+  fetch("https://api.inaturalist.org/v1/observations/" + ids.map(encodeURIComponent).join(","))
+    .then(function (response) {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    })
+    .then(function (data) {
+      var byId = {};
+      (data.results || []).forEach(function (obs) { byId[String(obs.id)] = obs; });
+      cards.forEach(function (card) {
+        var obs = byId[card.getAttribute("data-inat-observation")];
+        if (!obs) return;
+        var photo = obs.photos && obs.photos[0];
+        if (photo && photo.url) {
+          var img = document.createElement("img");
+          img.src = photo.url.replace("/square.", "/large.");
+          img.alt = card.querySelector(".highlight__title").textContent;
+          img.loading = "lazy";
+          // Optional crop and rotation, set per highlight in the front matter.
+          var focus = card.getAttribute("data-focus");
+          var zoom = parseFloat(card.getAttribute("data-zoom"));
+          var rotate = parseFloat(card.getAttribute("data-rotate"));
+          var transforms = [];
+          if (rotate) transforms.push("rotate(" + rotate + "deg)");
+          if (zoom > 1) transforms.push("scale(" + zoom + ")");
+          if (focus) {
+            // focus is given as seen on the page; with the photo turned
+            // 180 degrees, that point sits at the mirrored spot of the
+            // original image. Rotation always turns around the centre.
+            var position = focus;
+            if (rotate === 180) {
+              position = focus.split(/\s+/).map(function (v) {
+                return (100 - parseFloat(v)) + "%";
+              }).join(" ");
+            }
+            img.style.objectPosition = position;
+            if (!rotate) img.style.transformOrigin = focus;
+          }
+          if (transforms.length) img.style.transform = transforms.join(" ");
+          var media = card.querySelector(".highlight__media");
+          media.appendChild(img);
+          media.removeAttribute("aria-hidden");
+        }
+        var sci = card.querySelector(".highlight__sci");
+        if (obs.taxon && obs.taxon.name) {
+          sci.textContent = obs.taxon.name;
+          sci.hidden = false;
+        }
+      });
+    })
+    .catch(function () {});
+})();

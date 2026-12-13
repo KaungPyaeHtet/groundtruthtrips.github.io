@@ -85,6 +85,29 @@ bioblitz:
   url: "https://www.inaturalist.org/projects/groundtruth-trip-bintan-2026-bioblitz"
   project: "groundtruth-trip-bintan-2026-bioblitz"   # iNaturalist project slug or id
   description: "During the trip, the group records the plants, animals and fungi they encounter on iNaturalist. The latest observations appear below as they are added."
+  # Highlights shown above the latest observations. The photo (the
+  # observation's first) and species name are loaded from iNaturalist by
+  # observation id; entries without an id are not shown. Optional: focus
+  # (the part of the photo to keep in view, as seen on the page, e.g.
+  # "48% 53%"), zoom (e.g. 1.8, zooms into focus) and rotate (degrees,
+  # e.g. 180, to turn the photo).
+  highlights:
+    - observation: "419248608"
+      title: "Bintan Island pale-thighed langur"
+      caption: "Spotted on the Politeknik Bintan Cakrawala campus and again at Pak Madun's Palace in Pengudang."
+      zoom: 1.8
+      focus: "48% 53%"
+    - observation: "419639202"
+      title: "Giraffe mantis"
+      caption: "Found at our hotel."
+    - observation: "419824795"
+      title: "Mangrove horseshoe crabs"
+      caption: "Several of them on the shore at Pengudang."
+      rotate: 180
+      focus: "50% 70%"
+    - observation: "419390719"
+      title: "A large caterpillar"
+      caption: "Found at the Kopi Sangit Bawah Langit coffee plantation; probably belonging to the genus Trabala."
 
 resources:
   - label: "Packing list"
