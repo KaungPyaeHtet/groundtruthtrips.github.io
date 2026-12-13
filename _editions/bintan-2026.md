@@ -7,12 +7,12 @@ year: 2026
 status: "upcoming"                 # upcoming | ongoing | completed
 summary: "Computer science students working with local partners on biodiversity and conservation challenges in Bintan."
 intro: "Undergraduate computing students from NUS will spend twelve days in Bintan learning about local biodiversity and conservation initiatives and working with local partners on technology projects. The trip takes place under the CCSGP Study Trip Programme as a new land-based trip format."
-hero_image: "/assets/images/bintan/photos/main-background.jpg"
-hero_image_alt: "Wooden stilt houses and a moored boat on the water at Pengudang, Bintan"
-hero_image_position: "center bottom"   # which part of the photo stays visible when cropped
+hero_image: "/assets/images/bintan/photos/group-photo.jpg"
+hero_image_alt: "Group photo of the NUS and Politeknik Bintan Cakrawala students and staff in front of the Aula Cakrawala hall"
+hero_image_position: "center 70%"   # which part of the photo stays visible when cropped
 hero_image_credit:
-  text: "Pengudang, Bintan"
-  note: "Manuel Rigger"
+  text: "NUS and Politeknik Bintan Cakrawala team"
+  note: "Rizky Ramadhan Sabda Pamudji"
 map_url: "https://www.google.com/maps/d/edit?mid=1XR6m1K8Lg8Mv2kedVnW-2y2SatFjSNQ&ll=1.111670862885504%2C104.27939995043934&z=12"
 featured: true
 
