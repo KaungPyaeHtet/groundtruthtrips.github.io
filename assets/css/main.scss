@@ -1449,3 +1449,40 @@ button { font-family: inherit; }
   font-style: italic;
   color: var(--color-text-muted);
 }
+
+// ============================================================================
+// Section links: a copy-link button after each trip-page section heading
+// (assets/js/section-links.js)
+// ============================================================================
+
+.edition-section[id] {
+  scroll-margin-top: 5rem;   // clear the sticky site header
+}
+
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+
+  h2:hover &,
+  &:focus-visible,
+  &.is-copied { opacity: 1; }
+
+  &:hover { color: var(--color-primary); }
+
+  // No hover on touch screens: keep it faintly visible.
+  @media (hover: none) { opacity: 0.5; }
+}
+
+.section-link__status {
+  font-size: 0.8rem;
+  font-weight: 400;
+  font-family: var(--font-sans);
+  color: var(--color-primary);
+}
