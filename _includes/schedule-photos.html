@@ -1,0 +1,12 @@
+{% comment %}Grid of a schedule day's photos. Pass photos=<list of {src, alt, caption, large, credit}>; large: true spans the full width, uncropped. The photographer (credit, else the page's schedule_photo_credit) shows as a hover tooltip, not as text. The grid shows the small copy in thumbs/ next to each photo (made by scripts/make-thumbnails.py), except for large photos; clicking opens the original.{% endcomment %}
+<div class="schedule__photos">
+  {% for photo in include.photos %}
+    {% assign credit = photo.credit | default: page.schedule_photo_credit %}
+    {% assign file = photo.src | split: '/' | last %}
+    {% if photo.large %}{% assign shown = photo.src %}{% else %}{% assign shown = photo.src | remove: file | append: 'thumbs/' | append: file %}{% endif %}
+    <figure class="schedule__photo{% if photo.large %} schedule__photo--large{% endif %}">
+      <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer"><img src="{{ shown | relative_url }}" alt="{{ photo.alt | escape }}"{% if credit %} title="Photo: {{ credit | escape }}"{% endif %} loading="lazy"></a>
+      {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure>
+  {% endfor %}
+</div>
