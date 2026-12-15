@@ -52,6 +52,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Cici Shantika"
         photo: "/assets/images/people/cici-shantika.jpg"
         quote: "I am a student at Politeknik Bintan Cakrawala. I am participating in this activity to discover and explore the natural environment of Bintan, learn about wildlife conservation, and gain new experiences alongside students from NUS."
+      - name: "Sabariah"
+        photo: "/assets/images/people/sabariah.jpg"
+        quote: "I am a student at Politeknik Bintan Cakrawala. I joined this activity to learn more about Bintan’s destinations, study wildlife conservation, and help develop tourism destinations in Bintan. I also want to gain new experiences and learn together with students from NUS."
       - name: "Putri F. Army"
         staff: true
         photo: "/assets/images/people/putri-f-army.jpg"
