@@ -1450,6 +1450,27 @@ button { font-family: inherit; }
   color: var(--color-text-muted);
 }
 
+// Collapsed long quote (assets/js/participant-quotes.js): first three lines.
+.participant__quote.is-clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+.participant__more {
+  margin-top: 0.2rem;
+  padding: 0;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 // ============================================================================
 // Section links: a copy-link button after each trip-page section heading
 // (assets/js/section-links.js)

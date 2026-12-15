@@ -53,15 +53,21 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
         quote: "I walk sideways, but my projects only move forward."
   - group: "National University of Singapore"
     people:
+      - name: "Jia Yew"
+        photo: "/assets/images/people/jia-yew.jpg"
+        quote: "I joined the Bintan Study Trip because the fun mix of conservation learning, cross-cultural exchange, field activities and student-led computing projects sounds exciting. Canopy Bridge is my favourite term in Bintan because it helps Bintan langurs navigate safely through thick and thin."
+      - name: "Kaung Pyae Htet"
+        photo: "/assets/images/people/kaung-pyae-htet.jpg"
+        quote: "I joined for the monkeys and monitor lizards, discovered mangrove kayaking, and left with muddy shoes, good memories, and bigger ideas for nature."
+      - name: "Manuel Rigger"
+        photo: "/assets/images/people/manuel-rigger.jpg"
+        quote: "Put it on iNaturalist!"
       - name: "Belangkas the Horseshoe Crab"   # example placeholder
         photo: "/assets/images/people/example-horseshoe-crab.jpg"
         quote: "Survived five mass extinctions. One more deadline is fine."
       - name: "Bintang the Sand Star"   # example placeholder
         photo: "/assets/images/people/example-sand-star.jpg"
         quote: "I joined to see whether software could help the people who look after the mangroves. I left with sunburn, new friends on both sides of the strait, and a lot more respect for anything that lives in the mud."
-      - name: "Manuel Rigger"
-        photo: "/assets/images/people/manuel-rigger.jpg"
-        quote: "Put it on iNaturalist!"
 
 key_dates:
   - when: "Sat, 5 December 2026"
