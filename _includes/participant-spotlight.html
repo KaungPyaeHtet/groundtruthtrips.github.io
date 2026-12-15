@@ -13,7 +13,7 @@ without JavaScript). Reads page.participants, like participants.html.
       <img class="avatar-spotlight__photo" src="{{ person.photo | relative_url }}" alt="">
       <div class="avatar-spotlight__text">
         {% if person.quote %}<p class="avatar-spotlight__bubble{% if person.quote.size > 90 %} avatar-spotlight__bubble--long{% endif %}">{{ person.quote }}</p>{% endif %}
-        <p class="avatar-spotlight__name">{{ person.name }}<span class="avatar-spotlight__group">{{ group.group }}</span></p>
+        <p class="avatar-spotlight__name">{{ person.name }}<span class="avatar-spotlight__group">{% if person.staff %}{{ person.role | default: "Staff" }}, {% endif %}{{ group.group }}</span></p>
       </div>
     </li>
     {% endfor %}{% endfor %}

@@ -43,13 +43,17 @@ local_partners:
     logo_alt: "Centre for Computing for Social Good and Philanthropy (CCSGP) logo"
     photo: "/assets/images/people/prabhu-natarajan.jpg"
 
-participants:   # avatars on the trip page; each person: name, photo (square works best), quote (a slogan, why they joined, what they got out of it…)
+participants:   # avatars on the trip page; each person: name, photo (square works best), quote (a slogan, why they joined, what they got out of it…); staff: true lists them last, highlighted (caption: role, default 'Staff')
   - group: "Politeknik Bintan Cakrawala"
     people:
       - name: "Tara Liya Nofiyani"
         photo: "/assets/images/people/tara-liya-nofiyani.jpg"
         quote: "May I never outgrow the urge to discover; I collect perspectives, not destinations."
+      - name: "Cici Shantika"
+        photo: "/assets/images/people/cici-shantika.jpg"
+        quote: "I am a student at Politeknik Bintan Cakrawala. I am participating in this activity to discover and explore the natural environment of Bintan, learn about wildlife conservation, and gain new experiences alongside students from NUS."
       - name: "Putri F. Army"
+        staff: true
         photo: "/assets/images/people/putri-f-army.jpg"
         quote: "I loved seeing how PBC and NUS students collaborate and give back to Bintan’s tourism community in this program. Language was never a barrier to sharing, giving, and becoming family."
   - group: "National University of Singapore"
@@ -61,6 +65,7 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
         photo: "/assets/images/people/kaung-pyae-htet.jpg"
         quote: "I joined for the monkeys and monitor lizards, discovered mangrove kayaking, and left with muddy shoes, good memories, and bigger ideas for nature."
       - name: "Manuel Rigger"
+        staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
         quote: "Put it on iNaturalist!"
 

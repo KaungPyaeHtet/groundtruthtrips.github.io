@@ -1,6 +1,8 @@
 {% comment %}
 Participants section: per group, a grid of all avatars with names and quotes.
-Reads page.participants: a list of {group, people: [{name, photo, quote}]}.
+Reads page.participants: a list of {group, people: [{name, photo, quote, staff, role}]}.
+People with staff: true come last in their group, on a tinted card captioned
+with their role (default "Staff").
 The rotating spotlight beside "About" is participant-spotlight.html.
 {% endcomment %}
 <section class="edition-section" id="participants" aria-labelledby="participants-heading">
@@ -8,14 +10,12 @@ The rotating spotlight beside "About" is participant-spotlight.html.
   {% for group in page.participants %}
   <h3 class="participants__group">{{ group.group }}</h3>
   {% if group.people and group.people.size > 0 %}
+  {% comment %}Students first, then staff (staff: true), highlighted with a caption; each alphabetical by name.{% endcomment %}
+  {% assign students = group.people | where_exp: "p", "p.staff != true" | sort_natural: "name" %}
+  {% assign staff = group.people | where: "staff", true | sort_natural: "name" %}
   <ul class="participants__grid">
-    {% for person in group.people %}
-    <li class="participant">
-      <img class="participant__photo" src="{{ person.photo | relative_url }}" alt="" loading="lazy">
-      <p class="participant__name">{{ person.name }}</p>
-      {% if person.quote %}<p class="participant__quote">&ldquo;{{ person.quote }}&rdquo;</p>{% endif %}
-    </li>
-    {% endfor %}
+    {% for person in students %}{% include participant-card.html person=person %}{% endfor %}
+    {% for person in staff %}{% include participant-card.html person=person %}{% endfor %}
   </ul>
   {% else %}
   <p class="edition-section__note">Coming soon.</p>
