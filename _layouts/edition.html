@@ -128,12 +128,39 @@ layout: default
       <p class="edition-section__note">This is a preliminary schedule. It will be adjusted during the trip depending on weather, project progress, and the availability of local partners.</p>
       <ol class="schedule">
         {% for day in page.schedule %}
-          <li class="schedule__row">
-            <p class="schedule__date">{{ day.date }}</p>
-            <p class="schedule__plan">{{ day.plan }}</p>
+          {% if day.description or day.photos or day.photo_groups %}
+          <li class="schedule__item">
+            <details class="schedule__details" name="schedule-day">
+              <summary class="schedule__row schedule__row--toggle">
+                <span class="schedule__date">{{ day.date }}</span>
+                <span class="schedule__plan">{{ day.plan }}</span>
+                <span class="schedule__chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="schedule__body">
+                {% if day.description %}<p class="schedule__description">{{ day.description }}</p>{% endif %}
+                {% for group in day.photo_groups %}
+                  <div class="schedule__photo-group">
+                    {% if group.title %}<p class="schedule__photo-group-title">{{ group.title }}</p>{% endif %}
+                    {% include schedule-photos.html photos=group.photos %}
+                  </div>
+                {% endfor %}
+                {% if day.photos and day.photos.size > 0 %}
+                  {% include schedule-photos.html photos=day.photos %}
+                {% endif %}
+              </div>
+            </details>
           </li>
+          {% else %}
+          <li class="schedule__item">
+            <div class="schedule__row">
+              <p class="schedule__date">{{ day.date }}</p>
+              <p class="schedule__plan">{{ day.plan }}</p>
+            </div>
+          </li>
+          {% endif %}
         {% endfor %}
       </ol>
+      <script src="{{ '/assets/js/schedule.js' | relative_url }}" defer></script>
     </section>
     {% endif %}
 
