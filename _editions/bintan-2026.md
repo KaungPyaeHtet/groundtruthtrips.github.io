@@ -42,6 +42,27 @@ local_partners:
     logo_alt: "Centre for Computing for Social Good and Philanthropy (CCSGP) logo"
     photo: "/assets/images/people/prabhu-natarajan.jpg"
 
+participants:   # avatars on the trip page; each person: name, photo (square works best), quote (a slogan, why they joined, what they got out of it…)
+  - group: "Politeknik Bintan Cakrawala"
+    people:
+      - name: "Bila the Langur"   # example placeholder
+        photo: "/assets/images/people/example-bila.jpg"
+        quote: "I usually just watch the students from the trees behind campus. This time they started mapping where I live. Keep building those canopy bridges!"
+      - name: "Ketam the Crab"   # example placeholder
+        photo: "/assets/images/people/example-crab.jpg"
+        quote: "I walk sideways, but my projects only move forward."
+  - group: "National University of Singapore"
+    people:
+      - name: "Belangkas the Horseshoe Crab"   # example placeholder
+        photo: "/assets/images/people/example-horseshoe-crab.jpg"
+        quote: "Survived five mass extinctions. One more deadline is fine."
+      - name: "Bintang the Sand Star"   # example placeholder
+        photo: "/assets/images/people/example-sand-star.jpg"
+        quote: "I joined to see whether software could help the people who look after the mangroves. I left with sunburn, new friends on both sides of the strait, and a lot more respect for anything that lives in the mud."
+      - name: "Manuel Rigger"
+        photo: "/assets/images/people/manuel-rigger.jpg"
+        quote: "Put it on iNaturalist!"
+
 key_dates:
   - when: "Sat, 5 December 2026"
     title: "End of the examination period"

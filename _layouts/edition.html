@@ -51,9 +51,12 @@ layout: default
     {% endif %}
 
     {% unless content == empty %}
-    <section class="edition-section" aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      {{ content }}
+    <section class="edition-section{% if page.participants %} edition-section--with-aside{% endif %}" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading">About</h2>
+        {{ content }}
+      </div>
+      {% if page.participants %}{% include participant-spotlight.html %}{% endif %}
     </section>
     {% endunless %}
 
@@ -241,6 +244,10 @@ layout: default
       </div>
       <script src="{{ '/assets/js/carousel.js' | relative_url }}" defer></script>
     </section>
+    {% endif %}
+
+    {% if page.participants and page.participants.size > 0 %}
+    {% include participants.html %}
     {% endif %}
 
     {% assign has_local_partners = false %}

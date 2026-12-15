@@ -1,0 +1,24 @@
+{% comment %}
+Participants section: per group, a grid of all avatars with names and quotes.
+Reads page.participants: a list of {group, people: [{name, photo, quote}]}.
+The rotating spotlight beside "About" is participant-spotlight.html.
+{% endcomment %}
+<section class="edition-section" aria-labelledby="participants-heading">
+  <h2 id="participants-heading">Participants</h2>
+  {% for group in page.participants %}
+  <h3 class="participants__group">{{ group.group }}</h3>
+  {% if group.people and group.people.size > 0 %}
+  <ul class="participants__grid">
+    {% for person in group.people %}
+    <li class="participant">
+      <img class="participant__photo" src="{{ person.photo | relative_url }}" alt="" loading="lazy">
+      <p class="participant__name">{{ person.name }}</p>
+      {% if person.quote %}<p class="participant__quote">&ldquo;{{ person.quote }}&rdquo;</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="edition-section__note">Coming soon.</p>
+  {% endif %}
+  {% endfor %}
+</section>
