@@ -1,7 +1,7 @@
 ---
 title: "Gudem Bee Farm: Honey Passport"
 description: "A phone guide for visitors to a stingless bee farm in Bintan: scan the QR sign at each hive, and the bee tells its own story in English, Bahasa Indonesia or Chinese."
-image: /assets/images/bintan/photos/gudem-bees.jpg
+image: cover.jpg
 trip: bintan-2026
 ---
 
