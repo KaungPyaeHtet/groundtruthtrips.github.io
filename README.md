@@ -111,9 +111,9 @@ a folder `projects/<trip>/<project>/` whose `index.md` (or `index.html`) front
 matter (title, description, image, trip, optional `external_url`) becomes a
 card in the trip page's Projects section. The card links to the project's own
 page on this site or to an external website. The step-by-step guide for
-students is [`projects/README.md`](projects/README.md); the examples are
-`projects/bintan-2026/example-project/` (a page on this site) and
-`projects/bintan-2026/bioblitz/` (an external website).
+students is [`projects/README.md`](projects/README.md). Each Bintan 2026 team
+starts from a placeholder page in `projects/bintan-2026/` (one per partner
+site) with a suggested template that the team can freely change.
 
 ## Deployment (GitHub Pages)
 

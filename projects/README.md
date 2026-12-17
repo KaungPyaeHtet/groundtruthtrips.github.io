@@ -17,6 +17,21 @@ projects/<trip>/<your-project>/index.md
   (e.g. `mangrove-monitor`). It becomes the address of your page:
   `/projects/bintan-2026/mangrove-monitor/`.
 
+**Bintan 2026 teams:** your project already has a placeholder page, so you
+don't need to create one. Edit the `index.md` in your team's folder:
+
+| Project | Folder |
+|---|---|
+| Rumah Batik Bintan | `projects/bintan-2026/rumah-batik-bintan/` |
+| Bintan Tourism Village | `projects/bintan-2026/bintan-tourism-village/` |
+| Gudem Bee Farm | `projects/bintan-2026/gudem-bee-farm/` |
+| Kopi Sangit Bawah Langit | `projects/bintan-2026/kopi-sangit-bawah-langit/` |
+| D'Bamboo Kamp | `projects/bintan-2026/dbamboo-kamp/` |
+
+You can change everything on it: the title, the card's description and image,
+and the suggested sections, which you can rewrite, rename or delete. You can
+also turn it into one of the other two kinds below.
+
 You never need to edit any other file: the card appears on the trip page
 automatically. Please don't change `_editions/`, `_layouts/`, `_includes/` or
 `assets/css/` for your project; ask the organizer if you need something there.
@@ -26,10 +41,11 @@ automatically. Please don't change `_editions/`, `_layouts/`, `_includes/` or
 ### 1. A page on this website (easiest)
 
 Write your page in Markdown; it gets the site's header, footer and style.
-Start by copying the example:
+Bintan 2026 teams already have such a page. For a new project, copy an
+existing one and replace its content:
 
 ```bash
-cp -r projects/bintan-2026/example-project projects/bintan-2026/my-project
+cp -r projects/bintan-2026/gudem-bee-farm projects/bintan-2026/my-project
 ```
 
 Then edit `index.md`. The part between the `---` lines (the "front matter")
@@ -101,8 +117,6 @@ external_url: "https://www.inaturalist.org/projects/groundtruth-trip-bintan-2026
 A sentence or two for anyone who opens this page directly.
 ```
 
-See `projects/bintan-2026/bioblitz/` for this example.
-
 ## Images
 
 - `image` can be a file in your folder (`cover.jpg`), an image already on the
@@ -111,7 +125,7 @@ See `projects/bintan-2026/bioblitz/` for this example.
 - The card shows the image in a wide 16:9 frame, cropped from the centre.
 - Inside your page, show images from your folder with a relative path:
   `![What the photo shows](photo.jpg)`. For images elsewhere on the site, use
-  `{{ "/assets/images/..." | relative_url }}` as in the example project.
+  `{{ "/assets/images/..." | relative_url }}`.
 - Use photos you took yourself, or that you have permission to use, and check
   with the people in them before publishing.
 - Make images small and remove their metadata (which can include GPS

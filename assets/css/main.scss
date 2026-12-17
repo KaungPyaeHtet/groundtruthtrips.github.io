@@ -1625,3 +1625,14 @@ button { font-family: inherit; }
   font-family: var(--font-sans);
   color: var(--color-primary);
 }
+
+// "Edit this page" note on placeholder project pages
+.project-note {
+  background: var(--color-accent-tint);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  margin-block: var(--space-3);
+
+  p:last-child { margin-bottom: 0; }
+}
