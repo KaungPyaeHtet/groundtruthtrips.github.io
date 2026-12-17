@@ -60,20 +60,21 @@ layout: default
     </section>
     {% endunless %}
 
-    {% if page.key_dates and page.key_dates.size > 0 %}
-    <section class="edition-section" id="key-dates" aria-labelledby="key-dates-heading">
-      <h2 id="key-dates-heading">Key dates</h2>
-      <ol class="timeline">
-        {% for entry in page.key_dates %}
-          <li class="timeline__item">
-            <p class="timeline__when">{{ entry.when }}</p>
-            <h3 class="timeline__title">{{ entry.title }}</h3>
-            {% if entry.description %}<p class="timeline__description">{{ entry.description }}</p>{% endif %}
-          </li>
-        {% endfor %}
-      </ol>
+    <section class="edition-section" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Student projects</h2>
+      <p class="edition-section__note">The projects that the NUS and Politeknik Bintan Cakrawala students created during the trip, together with local partners.</p>
+      {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
+      {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
+      {% if trip_projects.size > 0 %}
+        <div class="projects-grid">
+          {% for project in trip_projects %}
+            {% include project-card.html project=project %}
+          {% endfor %}
+        </div>
+      {% else %}
+        <p>Projects will be developed during the trip in response to challenges identified together with local partners.</p>
+      {% endif %}
     </section>
-    {% endif %}
 
     {% if page.objectives and page.objectives.size > 0 %}
     <section class="edition-section" id="objectives" aria-labelledby="objectives-heading">
@@ -110,7 +111,7 @@ layout: default
         </div>
       </div>
       {% if page.program_elements and page.program_elements.size > 0 %}
-        <p class="edition-section__note">The detailed program remains flexible and is planned around the following elements.</p>
+        <p class="edition-section__note">The program is built around the following elements.</p>
         <ul class="element-list">
           {% for element in page.program_elements %}
             <li>
@@ -124,8 +125,7 @@ layout: default
 
     {% if page.schedule and page.schedule.size > 0 %}
     <section class="edition-section" id="schedule" aria-labelledby="schedule-heading">
-      <h2 id="schedule-heading">Preliminary schedule</h2>
-      <p class="edition-section__note">This is a preliminary schedule. It will be adjusted during the trip depending on weather, project progress, and the availability of local partners.</p>
+      <h2 id="schedule-heading">Schedule</h2>
       <ol class="schedule">
         {% for day in page.schedule %}
           {% if day.description or day.photos or day.photo_groups %}
@@ -167,7 +167,6 @@ layout: default
     {% if page.activities and page.activities.size > 0 %}
     <section class="edition-section" id="activities" aria-labelledby="activities-heading">
       <h2 id="activities-heading">Activities</h2>
-      <p class="edition-section__note">Planned activities under consideration for this edition. Not guaranteed, and subject to change based on factors such as weather conditions.</p>
       <div class="activities-grid">
         {% for activity in page.activities %}
           {% assign activity_image_file = nil %}
@@ -188,21 +187,6 @@ layout: default
       </div>
     </section>
     {% endif %}
-
-    <section class="edition-section" id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
-      {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
-      {% if trip_projects.size > 0 %}
-        <div class="projects-grid">
-          {% for project in trip_projects %}
-            {% include project-card.html project=project %}
-          {% endfor %}
-        </div>
-      {% else %}
-        <p>Projects will be developed during the trip in response to challenges identified together with local partners.</p>
-      {% endif %}
-    </section>
 
     {% if page.bioblitz and page.bioblitz.url %}
     <section class="edition-section" id="bioblitz" aria-labelledby="bioblitz-heading">
@@ -350,6 +334,21 @@ layout: default
         </div>
       {% endif %}
     </section>
+
+    {% if page.key_dates and page.key_dates.size > 0 %}
+    <section class="edition-section" id="key-dates" aria-labelledby="key-dates-heading">
+      <h2 id="key-dates-heading">Key dates</h2>
+      <ol class="timeline">
+        {% for entry in page.key_dates %}
+          <li class="timeline__item">
+            <p class="timeline__when">{{ entry.when }}</p>
+            <h3 class="timeline__title">{{ entry.title }}</h3>
+            {% if entry.description %}<p class="timeline__description">{{ entry.description }}</p>{% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
 
   </div>
   <script src="{{ '/assets/js/section-links.js' | relative_url }}" defer></script>

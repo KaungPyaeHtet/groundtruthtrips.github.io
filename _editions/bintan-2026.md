@@ -28,7 +28,7 @@ organizer:
 
 local_partners:
   - name: "Dr. Ayu Dewi Karuniawati"
-    description: "Tourism Lecturer, Politeknik Bintan Cakrawala — local academic partner and host for classroom activities and student exchange."
+    description: "Director and Tourism Lecturer, Politeknik Bintan Cakrawala — local academic partner and host for classroom activities and student exchange."
     logo: "/assets/images/partners/pbc-logo.png"
     photo: "/assets/images/people/ayu-dewi-karuniawati.jpg"
     logo_alt: "Politeknik Bintan Cakrawala logo"
@@ -1009,10 +1009,4 @@ gallery:
 # projects/bintan-2026/ (see projects/README.md).
 ---
 
-Ground Truth: Bintan 2026 combines field activities, conservation learning, cross-cultural exchange, and student-led computing projects.
-
-The trip is planned for a group of around ten NUS School of Computing students, accompanied by a staff member, over twelve days beginning shortly after the Semester 1 examination period.
-
-Classroom and project sessions would be based at Politeknik Bintan Cakrawala, with field activities at sites across Bintan. December is a wetter period on the island, so the programme is designed to stay flexible.
-
-The schedule on this page is preliminary rather than fixed. Activities, timing, and arrangements remain subject to local conditions such as weather, and to confirmation with local partners.
+Ground Truth: Bintan 2026 was a twelve-day study trip in which ten NUS School of Computing students learned about biodiversity and conservation initiatives from local communities in Bintan, designed software-based solutions to the challenges they encountered, and took part in cross-cultural exchange. It was organised in close collaboration with Politeknik Bintan Cakrawala (PBC), whose students and staff were partners throughout. The projects centre on sustainable deployment and community empowerment, and several were developed jointly by PBC and NUS students.
