@@ -1,64 +1,108 @@
 ---
-title: "Gudem Bee Farm"
-description: "Placeholder: the student project with Gudem Bee Farm. The team will replace this with a one-sentence summary."
+title: "Gudem Bee Farm: Honey Passport"
+description: "A phone guide for visitors to a stingless bee farm in Bintan: scan the QR sign at each hive, and the bee tells its own story in English, Bahasa Indonesia or Chinese."
 image: /assets/images/bintan/photos/gudem-bees.jpg
 trip: bintan-2026
 ---
 
-<div class="project-note" markdown="1">
-**This page is a placeholder that the team can freely change.** Replace the
-title, summary, photo and text with your own, and add, remove or rename
-sections as you like. The headings and questions below are only a suggested
-template; leave out any section that doesn't apply (for example, a project may
-have screenshots and documentation but no public demo or source code yet).
-To edit it, change `{{ page.path }}` in the [website’s repository](https://github.com/groundtruthtrips/groundtruthtrips.github.io); see the [guide for project pages](https://github.com/groundtruthtrips/groundtruthtrips.github.io/blob/main/projects/README.md).
-</div>
+<p><a class="button button--primary" href="https://gudem-bee-farm.vercel.app/" target="_blank" rel="noopener noreferrer">Open the Honey Passport &#8599;</a></p>
 
-## Project title
+*Opening the guide from here is a demo: stamps and the badge come only from the
+QR signs at the farm.*
 
-*One-sentence summary: What did the team make or explore, and who might it help?*
+## The Honey Passport
+
+Gudem Bee Farm in Sri Bintan keeps seven species of stingless bees (*kelulut*).
+The Honey Passport is a mobile web guide for its visitors: no app to install,
+it works on any phone, even with a weak signal, and the farm team can keep it up
+to date themselves.
 
 ## The need
 
-- *What need, challenge, or opportunity did the project focus on?*
-- *Who was affected by it, or who might benefit from addressing it?*
-- *What did the team learn about it from local partners, practitioners, or field visits?*
+Visitors walk past seven different bee species in a short visit. The
+differences between them, such as size, nests, behaviour and honey, are easy to miss.
 
-## The project
+Groups come from Indonesia and abroad, so one language is not enough. A local
+guide leads each group, but can't explain everything in every language.
 
-- *What did the team set out to create or investigate?*
-- *What did the team decide was in scope for the trip?*
+Some bees bite. Visitors need to know which hives to watch from a distance.
 
-## How the team worked
+Mobile signal at the farm is weak, and many visitors share one Wi-Fi.
 
-- *Who did the team consult or work with?*
-- *How did their input shape the project?*
-- *What did the NUS and PBC students each contribute?*
+The farm had no simple record of how many people visit, or where they come from.
 
 ## What the team made
 
-- *What did the team produce—for example, a prototype, software tool, design, or set of recommendations?*
-- *How does it address the need?*
-- *What can someone see or try?*
+**9 QR signs around the farm**: START at the entrance, one at each of the 7
+hives, and FINISH at the exit. Scanning opens the guide in the visitor's
+language.
 
-## Project materials
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0">
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="language.webp" alt="The language screen with Mr Meldi, the farm owner, and buttons for English, Bahasa Indonesia and Chinese" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Pick a language once</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="story.webp" alt="Itama's story page: the bee introduces itself in a speech bubble with a Listen button, above a close-up photo" loading="lazy" style="width:100%;border-radius:12px"><figcaption>The bee tells its story</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="visitor-tip.webp" alt="Canifrons' visitor tip page with a red High aggression label, asking visitors to watch quietly from a safe distance" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Safety labels and tips</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="chinese.webp" alt="Terminata's story page in Chinese, with the bee's name kept untranslated" loading="lazy" style="width:100%;border-radius:12px"><figcaption>English, Indonesian, Chinese</figcaption></figure>
+</div>
 
-*Include the materials that help someone understand, try, or continue the
-project. For each item, provide a short description and say who it is for.*
+**Bee stories.** At each hive, the bee introduces itself in six short pages:
+its name and size, a fun fact to spot on the real bee, its nest, how it
+behaves, its honey, and where it lives in Southeast Asia. Every page has a recorded
+voice in all three languages, so visitors can listen instead of read.
 
-- **Screenshots or photos:** *What do they show?*
-- **Demo:** *Is there a live version or short video?*
-- **Tutorial or user guide:** *Who is it for, and what does it help them do?*
-- **Documentation:** *What does someone need to know to understand or run the project?*
-- **Source code:** *Is there a public GitHub repository? Who might use or extend it?*
+**Bee safety in pictures.** Each bee shows a low, medium or high aggression
+label with a small animation. Biting bees add a calm visitor tip and a bee
+suit card.
+
+**Passport and badge.** Each scanned hive adds a stamp. At the exit, every
+visitor gets a rank and can save a badge picture. Finding all seven makes you
+a *Honey Expert*.
+
+**Farm map, honey shop and help.** A drawn map of the farm, the products the
+farm sells with real prices, and a button to call the farm.
+
+**Works offline.** After the first screen, the guide saves itself on the
+phone (about 3 MB with the voices in one language).
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0">
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="passport.webp" alt="The Honey Passport with 3 of 7 stamps collected and the bees not yet found greyed out" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Collect 7 stamps</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="map.webp" alt="A drawn map of the farm with picture markers for the toilet, shop, gazebos and nursery" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Farm map</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="shop.webp" alt="The honey shop with photos and prices of Itama honey in two sizes" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Honey shop</figcaption></figure>
+  <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="finish.webp" alt="The Finish page with the Honey Expert badge and two one-tap feedback questions" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Badge and feedback</figcaption></figure>
+</div>
+
+**For the farm team:**
+
+**Visitor numbers.** One question at the entrance ("Just me, or a group?")
+gives an honest count of visitors. Staff see it by day, month or year, together
+with languages, ratings and Indonesian or foreign visitors. The numbers are
+anonymous, kept long term, and backed up every month.
+
+**Switches.** Staff can hide a bee the farm no longer keeps, or a product
+that is sold out, in one tap.
+
+**Content editor.** Prices, products, stories, photos and voices can be
+changed from a phone without code. Every change is checked automatically
+before it goes live, and can be undone.
+
+**Printable QR posters.** The guide makes all 9 signs itself, ready to
+print on A5.
 
 ## Where it stands
 
-- *What was completed by the end of the trip?*
-- *What still needs to be developed, tested, or decided?*
-- *What would be a useful next step, and who could take it forward?*
+The guide is live at the farm, with all 7 bees, their stories and voices in
+three languages, and the printed QR signs.
 
-## What the team learned
+The farm team can update it themselves with the content editor. The
+maintenance guide is written in English and Bahasa Indonesia, for the students
+who take it over.
 
-- *What changed in the team’s understanding of the need?*
-- *What was challenging about working across languages, disciplines, or cultures?*
+Possible next steps: the farm checks the story facts, a new animation for
+every story page, new species as the farm adds them, and linking the guide
+with Bintan tourism and hotels.
+
+<!--
+  For the team: add here, if you like
+  - "How the team worked": who you worked with at the farm, and what the NUS and PBC students each did.
+  - "What the team learned".
+  - "team:" in the front matter above, e.g. team: ["Name A", "Name B"].
+-->
