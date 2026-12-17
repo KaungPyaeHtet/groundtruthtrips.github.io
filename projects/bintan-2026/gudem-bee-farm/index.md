@@ -12,81 +12,78 @@ QR signs at the farm.*
 
 ## The Honey Passport
 
-Our team created a storytelling web app about Gudem Bee Farm’s seven bee species
-to help visitors learn about and appreciate them.
+Our team created a storytelling web app about the seven stingless bee species at
+Gudem Bee Farm, to help visitors learn about them and appreciate them.
 
 ## The need
 
-The project focused on providing accessible and self-guided education at the
-Gudem Bee Farm. Limited manpower resources, language barriers, the lack of a
-visitor tracker, and the lack of storytelling along the route made it difficult
-to explain the farm's seven bee species to every visitor. This created an
-opportunity to use a multilingual web application and physical QR codes, which
-are located at each of the beehives, to share bee stories interactively while
-reducing the farm's reliance on human guides.
+The project focused on accessible, self-guided education at Gudem Bee Farm.
+Limited staff, language barriers, no way of counting visitors, and no
+storytelling along the route made it hard to explain the farm's seven bee
+species to every visitor. This was an opportunity to share the bees' stories
+interactively through a multilingual web app and QR codes at each beehive, and
+to make the farm less dependent on human guides.
 
-The main stakeholders affected were Gudem Bee Farm's staff and visitors,
-especially those with limited English proficiency, who found it difficult to
-guide multiple groups at the same time and explain the bee species
-consistently. Visitors, including walk-in tourists, foreign visitors, families
-and school groups without tour guides, could miss important information about
-the bees or become confused about the route. By addressing this issue with a
-multilingual self-guided web application, visitors can learn about the seven bee
-species at their own pace, while staff reduce their workload and provide a more
-consistent educational experience. The farm also benefits by preserving and
-sharing its knowledge with future visitors.
+The people most affected were the farm's staff and its visitors. Staff, many of
+whom speak limited English, found it hard to guide several groups at once and to
+explain the bee species consistently. Visitors such as walk-in tourists, foreign
+guests, families and school groups without a tour guide could miss important
+information about the bees or get lost along the route. With a multilingual,
+self-guided web app, visitors can learn about the seven species at their own
+pace, while staff have less work and can offer a more consistent experience. The
+farm also benefits by preserving its knowledge and sharing it with future
+visitors.
 
-Through our field visit and discussion with the Gudem Bee Farm staff, we learned
-that the main challenge was not a lack of information, but limited capacity to
-share it consistently. The farm relies heavily on the English-speaking owner,
-Mr Meldi, or external tour guides, while walk-in visitors may not receive
-adequate explanations. We also learned that visitor routes vary by package and
-request, and the existing entrance map is not supported by sufficient
-directional signs. When large groups arrive, they must be divided across several
-locations because staff cannot guide everyone at once.
+From our field visit and discussions with the farm staff, we learned that the
+main challenge was not a lack of information, but the limited capacity to share
+it consistently. The farm relies heavily on its English-speaking owner, Mr
+Meldi, or on external tour guides, so walk-in visitors may not get enough
+explanation. Visitor routes also vary by package and request, and the map at the
+entrance is not backed by enough direction signs. When large groups arrive, they
+have to be split across several places because the staff cannot guide everyone
+at once.
 
-The Gudem Bee Farm staff identified bee education and storytelling as especially
-important. They were interested in QR codes, audio guides, and a self-guided
-digital experience that could explain the seven bee species along the route.
-They also highlighted the need for simple visitor tracking tools, but noted that
-unreliable Wi-Fi bandwidth and limited manpower should be considered. Therefore,
-we learned that the solution should be multilingual, easy to update,
-low-maintenance and able to support every visitor independently.
+The staff saw bee education and storytelling as especially important. They were
+interested in QR codes, audio guides and a self-guided digital experience that
+could explain the seven species along the route. They also asked for a simple
+way to count visitors, while reminding us of the farm's unreliable Wi-Fi and
+limited staff. We concluded that the solution had to be multilingual, easy to
+update, low-maintenance, and able to support every visitor on their own.
 
 ## The project
 
-We set out to build an interactive bee education platform that works in three
-different languages (English, Mandarin and Bahasa Indonesia). Visitors scan QR
-codes at each location on the farm (entrance, beehives and end). Each bee
-species then tells its own story. We paired this with a visitor statistics
-dashboard and tracking system. This helps Gudem Bee Farm understand visitor
-traffic and engagement.
+We set out to build an interactive bee education platform in three languages:
+English, Bahasa Indonesia and Chinese. Visitors scan QR codes at the entrance,
+at each beehive and at the exit, and each bee species tells its own story. We
+paired this with a visitor statistics dashboard, so that the farm can follow
+how many people visit and how they use the guide.
 
-To keep our scope practical for the trip, we focused on key challenges like
-limited manpower and language barriers. Our solution centers on digital
-storytelling, multilingual support, visitor tracking, and easy content updates.
+To keep the scope realistic for the trip, we focused on the key challenges of
+limited staff and language barriers. Our solution centres on digital
+storytelling, multilingual support, visitor counting and easy content updates.
 
 ## How the team worked
 
-We worked closely with Gudem Bee Farm stakeholders and PBC students throughout
-the project. Before our trip, the PBC students briefed us on what to expect at
-the farm. They also explained how operations run. During our first visit, we
-met the stakeholders to observe the situation firsthand. We also checked if our
-initial idea was feasible. After building the prototype, we returned for a
-second visit to gather feedback and improve the solution.
+We worked closely with the farm and with the PBC students throughout the
+project. Before the trip, the PBC students briefed us on what to expect at the
+farm and how it runs. On our first visit, we met the farm team to see the
+situation first-hand and to check whether our initial idea was feasible. After
+building a prototype, we returned for a second visit to gather feedback and
+improve it.
 
-The owners' input shaped a few key changes. First, we added options for
-tourists to indicate their group size, such as "just me" or "group." This
-ensures young children without phones to scan the entrance QR code are still
-counted. Second, we let owners view visitor traffic by month and year. Third, we
-built an easy Content Management System (CMS). This lets staff add new bee
-species without touching any code.
+The farm's feedback led to three key changes. First, visitors now tell the
+guide whether they came alone or in a group, and how many people the group has,
+so that young children without a phone to scan the entrance QR code are still
+counted. Second, the owner can view visitor numbers by month and by year. Third,
+we built a simple content editor (a content management system, or CMS), so
+that staff can update the guide and even add new bee species without touching
+any code.
 
-Within the team, NUS students led the technical development, site checks, and
-updates. They also recorded the English and Mandarin voiceovers for the bees.
-PBC students supported communication and translation with the stakeholders.
-They checked accuracy and Bahasa Indonesia phrasing across our three languages.
-Finally, they recorded all the Bahasa Indonesia voiceovers.
+Within the team, the NUS students led the technical development, testing and
+updates, and recorded the English and Mandarin voices of the bees. The PBC
+students led communication and translation with the farm, checked the accuracy
+and the Bahasa Indonesia wording in all three languages, and recorded all the
+Bahasa Indonesia voices.
 
 ## What the team made
 
@@ -127,7 +124,7 @@ phone (about 3 MB with the voices in one language).
   <figure style="flex:1 1 130px;max-width:220px;margin:0"><img src="finish.webp" alt="The Finish page with the Honey Expert badge and two one-tap feedback questions" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Badge and feedback</figcaption></figure>
 </div>
 
-**For the farm team:**
+### For the farm team
 
 **Visitor numbers.** One question at the entrance ("Just me, or a group?")
 gives an honest count of visitors. Staff see it by day, month or year, together
@@ -146,31 +143,31 @@ print on A5.
 
 ## Where it stands
 
-By the end of the trip, we completed the platform and printed 9 QR codes for
-the farm to install. One code goes at the entrance, where the owner, Mr Meldi,
-introduces the bee farm. Each beehive also has its own QR code so visitors can
-learn about each bee species. Every scan earns visitors a digital stamp. At the
-exit, they can download their completed digital badge card as a souvenir and
-fill out a short survey.
+By the end of the trip, we had completed the platform and printed 9 QR signs for
+the farm to put up. The sign at the entrance opens a welcome from the owner, Mr
+Meldi. Each beehive has its own sign, so visitors can learn about every bee
+species, and each scan adds a stamp to their digital passport. At the exit,
+visitors can save a digital badge as a souvenir and answer two short questions
+about their visit.
 
-For the next step, the farm can let real visitors try the platform and refine
-it based on their feedback. Moving forward, the lecturer, PBC students, and the
-bee farm owner will work together to maintain and improve the site.
+As a next step, the farm can let real visitors try the guide and improve it
+based on their feedback. From here on, the lecturer, the PBC students and the
+farm owner will work together to maintain and improve it.
 
 ## What the team learned
 
-When we first arrived, we thought we were mainly there to help the local
-owners. We soon realized it was a two way learning experience. We learned a lot
-from them, such as how they care for the bees naturally. They do not force the
-bees to stay and instead let nature decide. We also learned that the taste of
-their honey changes depending on the season. Talking to the owner again also
-revealed small details we had missed. For example, young children do not have
-phones to scan QR codes, which can lead to inaccurate visitor numbers.
+When we first arrived, we thought we were mainly there to help the farm. We soon
+realised it was a two-way learning experience. We learned a lot from the farm
+team, such as how they care for their bees naturally: they never force a colony
+to stay, but let nature decide. We also learned that the taste of their honey
+changes with the seasons. Talking to the owner a second time revealed details we
+had missed. For example, young children have no phone to scan a QR code, which
+would have made the visitor numbers too low.
 
-Language was the biggest challenge when working across cultures. We relied on
-translation to understand the locals clearly. Fortunately, the PBC students and
-lecturers helped translate and share context so our team could keep the
-project moving forward.
+Language was the biggest challenge in working across cultures, and we relied on
+translation to understand each other clearly. Fortunately, the PBC students and
+lecturers helped translate and explain the context, which kept the project
+moving forward.
 
 <!--
   For the team: add "team:" in the front matter above, e.g. team: ["Name A", "Name B"].
