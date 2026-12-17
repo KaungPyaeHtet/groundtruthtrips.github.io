@@ -793,7 +793,7 @@ activities:
   - title: "Mangrove and Firefly Tour"
     description: "Explore Bintan's mangroves after dark and observe fireflies along the river."
     url: "https://bintanfireflies.com/"
-    image: "/assets/images/bintan/fireflies.jpg"
+    image: "/assets/images/bintan/photos/firefly-tour-boarding.jpg"
 
 gallery_credit: "Manuel Rigger"
 gallery:
