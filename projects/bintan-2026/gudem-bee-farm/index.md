@@ -53,6 +53,41 @@ unreliable Wi-Fi bandwidth and limited manpower should be considered. Therefore,
 we learned that the solution should be multilingual, easy to update,
 low-maintenance and able to support every visitor independently.
 
+## The project
+
+We set out to build an interactive bee education platform that works in three
+different languages (English, Mandarin and Bahasa Indonesia). Visitors scan QR
+codes at each location on the farm (entrance, beehives and end). Each bee
+species then tells its own story. We paired this with a visitor statistics
+dashboard and tracking system. This helps Gudem Bee Farm understand visitor
+traffic and engagement.
+
+To keep our scope practical for the trip, we focused on key challenges like
+limited manpower and language barriers. Our solution centers on digital
+storytelling, multilingual support, visitor tracking, and easy content updates.
+
+## How the team worked
+
+We worked closely with Gudem Bee Farm stakeholders and PBC students throughout
+the project. Before our trip, the PBC students briefed us on what to expect at
+the farm. They also explained how operations run. During our first visit, we
+met the stakeholders to observe the situation firsthand. We also checked if our
+initial idea was feasible. After building the prototype, we returned for a
+second visit to gather feedback and improve the solution.
+
+The owners' input shaped a few key changes. First, we added options for
+tourists to indicate their group size, such as "just me" or "group." This
+ensures young children without phones to scan the entrance QR code are still
+counted. Second, we let owners view visitor traffic by month and year. Third, we
+built an easy Content Management System (CMS). This lets staff add new bee
+species without touching any code.
+
+Within the team, NUS students led the technical development, site checks, and
+updates. They also recorded the English and Mandarin voiceovers for the bees.
+PBC students supported communication and translation with the stakeholders.
+They checked accuracy and Bahasa Indonesia phrasing across our three languages.
+Finally, they recorded all the Bahasa Indonesia voiceovers.
+
 ## What the team made
 
 **9 QR signs around the farm**: START at the entrance, one at each of the 7
@@ -111,20 +146,32 @@ print on A5.
 
 ## Where it stands
 
-The guide is live at the farm, with all 7 bees, their stories and voices in
-three languages, and the printed QR signs.
+By the end of the trip, we completed the platform and printed 9 QR codes for
+the farm to install. One code goes at the entrance, where the owner, Mr Meldi,
+introduces the bee farm. Each beehive also has its own QR code so visitors can
+learn about each bee species. Every scan earns visitors a digital stamp. At the
+exit, they can download their completed digital badge card as a souvenir and
+fill out a short survey.
 
-The farm team can update it themselves with the content editor. The
-maintenance guide is written in English and Bahasa Indonesia, for the students
-who take it over.
+For the next step, the farm can let real visitors try the platform and refine
+it based on their feedback. Moving forward, the lecturer, PBC students, and the
+bee farm owner will work together to maintain and improve the site.
 
-Possible next steps: the farm checks the story facts, a new animation for
-every story page, new species as the farm adds them, and linking the guide
-with Bintan tourism and hotels.
+## What the team learned
+
+When we first arrived, we thought we were mainly there to help the local
+owners. We soon realized it was a two way learning experience. We learned a lot
+from them, such as how they care for the bees naturally. They do not force the
+bees to stay and instead let nature decide. We also learned that the taste of
+their honey changes depending on the season. Talking to the owner again also
+revealed small details we had missed. For example, young children do not have
+phones to scan QR codes, which can lead to inaccurate visitor numbers.
+
+Language was the biggest challenge when working across cultures. We relied on
+translation to understand the locals clearly. Fortunately, the PBC students and
+lecturers helped translate and share context so our team could keep the
+project moving forward.
 
 <!--
-  For the team: add here, if you like
-  - "How the team worked": who you worked with at the farm, and what the NUS and PBC students each did.
-  - "What the team learned".
-  - "team:" in the front matter above, e.g. team: ["Name A", "Name B"].
+  For the team: add "team:" in the front matter above, e.g. team: ["Name A", "Name B"].
 -->
