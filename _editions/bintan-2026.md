@@ -852,14 +852,6 @@ resources:
   - label: "Packing list"
     url: "https://docs.google.com/document/d/1CdeCD5PCLE5w6Qhh0XEJrFvwYj8oSX2nz0E2jhsD9gc/edit?tab=t.0"
 
-updates:
-  - when: "5 November 2026"
-    title: "Preliminary schedule published"
-    description: "A more detailed, day-by-day preliminary schedule was added to this page. It will still be adjusted depending on weather, project progress and the availability of local partners."
-  - when: "1–2 November 2026"
-    title: "Recce trip to Bintan"
-    description: "Manuel Rigger visited Bintan to scout the planned sites and activities ahead of the trip. The photos on this page are from that visit."
-
 objectives:
   - title: "Biodiversity and conservation education"
     description: "Exposure to conservation practice through field activities, discussions with practitioners, and short student-led learning sessions."
@@ -918,6 +910,7 @@ activities:
     url: "https://bintanfireflies.com/"
     image: "/assets/images/bintan/photos/firefly-tour-boarding.jpg"
 
+gallery_note: "These photos are from the recce trip to Bintan on 1–2 November 2026, before the study trip."
 gallery_credit: "Manuel Rigger"
 gallery:
   - image: "/assets/images/bintan/photos/ferry-to-bintan.jpg"

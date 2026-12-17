@@ -244,7 +244,7 @@ layout: default
     {% if page.gallery and page.gallery.size > 0 %}
     <section class="edition-section" id="gallery" aria-labelledby="gallery-heading">
       <h2 id="gallery-heading">Gallery</h2>
-      {% if page.gallery_credit %}<p class="edition-section__note">Photos by {{ page.gallery_credit }} unless credited otherwise.</p>{% endif %}
+      {% if page.gallery_note or page.gallery_credit %}<p class="edition-section__note">{% if page.gallery_note %}{{ page.gallery_note }}{% endif %}{% if page.gallery_note and page.gallery_credit %}&#32;{% endif %}{% if page.gallery_credit %}Photos by {{ page.gallery_credit }} unless credited otherwise.{% endif %}</p>{% endif %}
       <div class="carousel" data-carousel>
         <div class="carousel__track" tabindex="0" role="region" aria-label="Photo gallery, scroll horizontally for more photos">
           {% for photo in page.gallery %}
@@ -348,23 +348,6 @@ layout: default
         <div class="map-placeholder" role="img" aria-label="Map of {{ page.location }} coming soon">
           <p>Map coming soon</p>
         </div>
-      {% endif %}
-    </section>
-
-    <section class="edition-section" id="updates" aria-labelledby="updates-heading">
-      <h2 id="updates-heading">Updates</h2>
-      {% if page.updates and page.updates.size > 0 %}
-        <ol class="timeline">
-          {% for update in page.updates %}
-            <li class="timeline__item">
-              <p class="timeline__when">{{ update.when }}</p>
-              <h3 class="timeline__title">{{ update.title }}</h3>
-              {% if update.description %}<p class="timeline__description">{{ update.description }}</p>{% endif %}
-            </li>
-          {% endfor %}
-        </ol>
-      {% else %}
-        <p class="edition-section__note">Project updates will appear here.</p>
       {% endif %}
     </section>
 
