@@ -67,6 +67,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Kaung Pyae Htet"
         photo: "/assets/images/people/kaung-pyae-htet.jpg"
         quote: "I joined for the monkeys and monitor lizards, discovered mangrove kayaking, and left with muddy shoes, good memories, and bigger ideas for nature."
+      - name: "Theodora Lee"
+        photo: "/assets/images/people/theodora-lee.jpg"
+        quote: "Good food, great vibes, and fun people"
       - name: "Manuel Rigger"
         staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
