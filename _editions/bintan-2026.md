@@ -70,6 +70,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Theodora Lee"
         photo: "/assets/images/people/theodora-lee.jpg"
         quote: "Good food, great vibes, and fun people"
+      - name: "Li Zuyi"
+        photo: "/assets/images/people/li-zuyi.jpg"
+        quote: "I joined this trip because I am interested in applying technical knowledge to practical local needs. In this trip, I enjoyed working with the stakeholders, discussing ideas and methodologies with my peers."
       - name: "Manuel Rigger"
         staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
