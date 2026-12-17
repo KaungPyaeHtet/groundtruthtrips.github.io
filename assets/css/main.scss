@@ -1209,11 +1209,22 @@ button { font-family: inherit; }
 }
 
 // Projects grid
+// At most three cards per row; an incomplete last row is centred (5 = 3 + 2).
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  gap: var(--space-3);
+  --project-gap: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--project-gap);
   margin-top: var(--space-2);
+
+  > .project-card {
+    flex: 0 0 calc((100% - 2 * var(--project-gap)) / 3);
+    min-width: 0;
+
+    @media (max-width: 60rem) { flex-basis: calc((100% - var(--project-gap)) / 2); }
+    @media (max-width: 36rem) { flex-basis: 100%; }
+  }
 }
 
 .project-card__link {
