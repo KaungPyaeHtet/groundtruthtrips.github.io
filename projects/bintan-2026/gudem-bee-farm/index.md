@@ -12,24 +12,46 @@ QR signs at the farm.*
 
 ## The Honey Passport
 
-Gudem Bee Farm in Sri Bintan keeps seven species of stingless bees (*kelulut*).
-The Honey Passport is a mobile web guide for its visitors: no app to install,
-it works on any phone, even with a weak signal, and the farm team can keep it up
-to date themselves.
+Our team created a storytelling web app about Gudem Bee Farm’s seven bee species
+to help visitors learn about and appreciate them.
 
 ## The need
 
-Visitors walk past seven different bee species in a short visit. The
-differences between them, such as size, nests, behaviour and honey, are easy to miss.
+The project focused on providing accessible and self-guided education at the
+Gudem Bee Farm. Limited manpower resources, language barriers, the lack of a
+visitor tracker, and the lack of storytelling along the route made it difficult
+to explain the farm's seven bee species to every visitor. This created an
+opportunity to use a multilingual web application and physical QR codes, which
+are located at each of the beehives, to share bee stories interactively while
+reducing the farm's reliance on human guides.
 
-Groups come from Indonesia and abroad, so one language is not enough. A local
-guide leads each group, but can't explain everything in every language.
+The main stakeholders affected were Gudem Bee Farm's staff and visitors,
+especially those with limited English proficiency, who found it difficult to
+guide multiple groups at the same time and explain the bee species
+consistently. Visitors, including walk-in tourists, foreign visitors, families
+and school groups without tour guides, could miss important information about
+the bees or become confused about the route. By addressing this issue with a
+multilingual self-guided web application, visitors can learn about the seven bee
+species at their own pace, while staff reduce their workload and provide a more
+consistent educational experience. The farm also benefits by preserving and
+sharing its knowledge with future visitors.
 
-Some bees bite. Visitors need to know which hives to watch from a distance.
+Through our field visit and discussion with the Gudem Bee Farm staff, we learned
+that the main challenge was not a lack of information, but limited capacity to
+share it consistently. The farm relies heavily on the English-speaking owner,
+Mr Meldi, or external tour guides, while walk-in visitors may not receive
+adequate explanations. We also learned that visitor routes vary by package and
+request, and the existing entrance map is not supported by sufficient
+directional signs. When large groups arrive, they must be divided across several
+locations because staff cannot guide everyone at once.
 
-Mobile signal at the farm is weak, and many visitors share one Wi-Fi.
-
-The farm had no simple record of how many people visit, or where they come from.
+The Gudem Bee Farm staff identified bee education and storytelling as especially
+important. They were interested in QR codes, audio guides, and a self-guided
+digital experience that could explain the seven bee species along the route.
+They also highlighted the need for simple visitor tracking tools, but noted that
+unreliable Wi-Fi bandwidth and limited manpower should be considered. Therefore,
+we learned that the solution should be multilingual, easy to update,
+low-maintenance and able to support every visitor independently.
 
 ## What the team made
 
